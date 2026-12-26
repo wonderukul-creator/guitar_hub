@@ -1,6 +1,6 @@
 // Newest version when online, saved copy when offline.
 const CACHE='guitar-lab-app';
-const FILES=['./','manifest.json','icon-192.png','icon-512.png'];
+const FILES=['./','firebase.js','manifest.json','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
